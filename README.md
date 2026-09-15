@@ -1,1 +1,1 @@
-just a polarbear 3D model lol
+A 3D polarbear model for website creating
